@@ -37,6 +37,8 @@ To develop the Legal Practice Management Solution tool for law firms, it is reco
 6. **Kanban:** To visualize the workflow and manage the development project tasks.
 
 
+***
+
 
 
 # Use Case 2: Lack of inclusive design in the survey interface
