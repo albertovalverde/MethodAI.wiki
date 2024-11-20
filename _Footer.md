@@ -1,3 +1,2 @@
 ---
-*MethodAI*  
-by Alberto Valverde
+*MethodAI* by Alberto Valverde
