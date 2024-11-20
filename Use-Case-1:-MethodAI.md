@@ -19,7 +19,7 @@ No previous efforts have been made to create a customized application exclusivel
 ### Success Indicators:
 The success of the application will be evident through its adoption by law firms, resulting in more efficient case management, reduced time spent on administrative tasks, and increased user satisfaction due to enhanced control over their legal cases.
 
-### MethodAI Proposal
+### MethodAI Proposal:
 To develop the Legal Practice Management Solution tool for law firms, it is recommended to use an agile methodology combined with Lean Six Sigma principles. This combination allows for iterative, user-centered development while optimizing processes and reducing waste. Here is an approach that can be followed for this use case:
 
 1. **Scrum as an agile framework:** Allows for developing the tool in sprints, with incremental deliveries and constant feedback from users (lawyers and law firm staff).
