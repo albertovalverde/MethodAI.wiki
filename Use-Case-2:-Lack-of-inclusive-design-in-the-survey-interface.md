@@ -1,5 +1,3 @@
-# Lack of inclusive design in the survey interface
-
 **Role**:  
 As a UX Designer focusing on accessibility, my role involves creating user interfaces that enable individuals facing typing challenges to effectively participate in surveys without relying on traditional text input methods.
 
