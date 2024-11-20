@@ -19,3 +19,6 @@ These initiatives have mainly focused on marking predetermined answers in a test
 
 **Success Indicators**:  
 Success will be marked by increased engagement and participation in surveys from users facing typing challenges, positive feedback on the accessibility and usability of the interface, and enhanced inclusivity in survey design for individuals with diverse needs. Success is also defined by the ability of users to express their opinions effectively and feel empowered in their survey interactions.
+
+**MethodAI proposal**:
+Considering the nature of the challenge and the need for user-friendliness, a combination of Design Thinking and Participatory Design methods would be ideal for this project. 
