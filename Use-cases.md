@@ -36,7 +36,7 @@ To develop the Legal Practice Management Solution tool for law firms, it is reco
    
 6. **Kanban:** To visualize the workflow and manage the development project tasks.
 
-
+# Use Case 2: Lack of inclusive design in the survey interface
 **Role**:  
 As a UX Designer focusing on accessibility, my role involves creating user interfaces that enable individuals facing typing challenges to effectively participate in surveys without relying on traditional text input methods.
 
@@ -60,3 +60,4 @@ Success will be marked by increased engagement and participation in surveys from
 
 **MethodAI Proposal:**
 Considering the nature of the challenge and the need for user-friendliness, a combination of **Design Thinking** would be ideal for this project. 
+
