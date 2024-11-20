@@ -1,1 +1,3 @@
-[MethodAI](https://github.com/albertovalverde/MethodAI)
+---
+*MethodAI*  
+by Alberto Valverde
