@@ -1,6 +1,6 @@
 # Lack of inclusive design in the survey interface
 
-**Role:**
+**Role**:
 I am a software developer tasked with creating an application tailored for law firms.
 
 **Target Audience:**
