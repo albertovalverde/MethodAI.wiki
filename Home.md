@@ -14,7 +14,7 @@ A Cutting-Edge Solution Merging Methodologies with Artificial Intelligence for R
 # Five (Ws)
 
 **Who - The target users of the MethodAI application.**
-The application is designed for innovators, product developers, and teams seeking to enhance their product development process through the integration of cutting-edge methodologies and artificial intelligence tools, fostering an efficient and user-centered innovation environment.
+The application is designed for innovators, product developers, and teams seeking to enhance their product development process.
 
 **What - The purpose of the MethodAI project.**
 MethodAI serves as an interactive Streamlit application that seamlessly integrates methodologies like Design Thinking and Lean Six Sigma with artificial intelligence to streamline the innovation process, emphasizing user-centered principles and facilitating rapid prototyping and efficient product development.
