@@ -8,7 +8,7 @@ A Cutting-Edge Solution Merging Methodologies with Artificial Intelligence for R
 
 `MethodAI` is an interactive Streamlit application that assists users in navigating the innovation process by seamlessly integrating various methodologies like Design Thinking and Lean Six Sigma. By capitalizing on artificial intelligence, the application enhances problem-solving efficiency while emphasizing user-centered principles, enabling rapid prototyping.
 
-# fundamental inquiries 
+# Fundamental inquiries 
 
 **Why?**
 Highlighting the lack of user-centered methodologies and the absence of prototypes before final production, ensures product viability by involving the user from the outset and allowing for testing before the definitive implementation.
